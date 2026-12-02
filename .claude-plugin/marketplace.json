@@ -11,7 +11,7 @@
     {
       "name": "groundwork",
       "description": "Comprehensive skills library: planning, design, TDD, debugging, collaboration patterns, and proven techniques. 40 skills, 18 agents.",
-      "version": "3.12.0",
+      "version": "3.13.0",
       "author": {
         "name": "Sebastiano Merlino",
         "email": "sebastiano@hey.com"
@@ -19,8 +19,8 @@
       "source": {
         "source": "github",
         "repo": "etr/groundwork",
-        "ref": "v3.12.0",
-        "sha": "11a615bf07b3dbecac551796f2cf311e21de348a"
+        "ref": "v3.13.0",
+        "sha": "7b9aff130e2d12259e9d5a2e4933a6a44d566a9b"
       },
       "category": "productivity"
     },
